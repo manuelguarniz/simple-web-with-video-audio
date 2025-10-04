@@ -1,0 +1,22 @@
+body {
+    background-color: bisque;
+}
+
+h1 {
+    color: blue;
+}
+
+@media (max-width:450px) {
+    body {
+        background-color: #9edff1;
+    }
+    h1 {
+        color: #f4723e;
+    }
+}
+
+@media (min-width: 450px) and (max-width: 720px) {
+    h1 {
+        color: green;
+    }
+}

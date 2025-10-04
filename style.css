@@ -1,0 +1,28 @@
+body {
+    font-size: 1.5rem;
+    background-color: aquamarine;
+}
+
+/* tablet */
+@media (min-width: 600px) {
+    body {
+        background-color: red;
+    }
+}
+/* Escritorio */
+@media (min-width: 1024px) {
+    body {
+        background-color: dodgerblue;
+    }
+}
+
+@keyframes mover {
+    from { transform: translateX(0); }
+    to { transform: translateX(100px); }
+}
+
+@media (max-width: 600px) {
+    div{
+        animation: mover 2s infinite alternate;
+    }
+}

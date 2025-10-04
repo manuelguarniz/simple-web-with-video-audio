@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./actividad.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <video autoplay loop muted>
+      <source src="./background.mp4" type="video/mp4" />
+    </video>
+    <video id="audio" autoplay loop hidden>
+      <source src="./wind-sound.mp3" type="audio/mp3" />
+    </video>
+    <header>
+      <ul>
+        <li><a href="#persona">Personal</a></li>
+        <li><a href="#preferencias">Preferencias</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li>
+          <button title="play-sound" type="button" class="play">
+            <i class="fas fa-volume-up"></i>
+          </button>
+        </li>
+      </ul>
+    </header>
+    <main>
+      <div class="content">
+        <section id="persona">
+          <h2>Datos personales</h2>
+          <ul>
+            <li>Nombres: Manuel Guarniz</li>
+            <li>Carrera: Ing. Sistemas</li>
+            <li>Edad: 30</li>
+          </ul>
+        </section>
+        <section id="preferencias">
+          <h2>Preferencias</h2>
+          <ul>
+            <li>Hobbies: Jugar dota</li>
+            <li>Plato favorito: Aji de gallina</li>
+            <li>Color favorito: rojo</li>
+          </ul>
+        </section>
+        <section id="contacto">
+          <h2>Contacto</h2>
+          <p>
+            Visitame en github como:
+            <a
+              href="https://github.com/manuelguarniz"
+              target="_blank"
+              rel="noopener"
+              >@manuelguarniz</a
+            >
+
+            repo:
+            <a
+              href="https://github.com/manuelguarniz/simple-web-with-video-audio"
+              target="_blank"
+              rel="noopener"
+              >ver aqui</a
+            >
+          </p>
+          <iframe
+            title="utp-direction"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d415.19594083612145!2d-79.03807958847433!3d-8.09824593285642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91ad3df18cf285af%3A0xd593c738492b03b0!2sUniversidad%20Tecnol%C3%B3gica%20del%20Per%C3%BA%20Sede%20Trujillo!5e0!3m2!1ses-419!2spe!4v1759521269690!5m2!1ses-419!2spe"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </section>
+      </div>
+    </main>
+  </body>
+
+  <script src="core.js"></script>
+</html>
